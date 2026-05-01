@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Colour system */
+  --color-paper: #F5F0E8;
+  --color-paper-dim: #EFE8DC;
+  --color-ink: #1A1208;
+  --color-ink-dim: #5A4A2A;
+  --color-ink-faint: #9A8A6A;
+  --color-rule: #C8BFA8;
+  --color-agree: #2A6A3A;
+  --color-differ: #8A2A2A;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Typography — references CSS vars injected by next/font on <html> */
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-baskerville);
+  --font-serif: var(--font-baskerville);
+  --font-fell: var(--font-fell-english);
+  --font-mono: var(--font-space-mono);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
 }
